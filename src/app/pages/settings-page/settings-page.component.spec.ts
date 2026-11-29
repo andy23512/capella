@@ -67,12 +67,12 @@ describe('SettingsPageComponent', () => {
   });
 
   describe('language', () => {
-    it('offers English and 繁體中文, each in its own language, and shows the current one', () => {
+    it('offers English, 繁體中文 and 日本語, each in its own language, and shows the current one', () => {
       const f = create();
       expect(
         radios(f, 0).map((r) => r.nativeElement.textContent.trim()),
-      ).toEqual(['English', '繁體中文']);
-      expect(checked(f, 0)).toEqual([true, false]);
+      ).toEqual(['English', '繁體中文', '日本語']);
+      expect(checked(f, 0)).toEqual([true, false, false]);
     });
 
     it('switches the site language, and remembers it', () => {
@@ -80,13 +80,20 @@ describe('SettingsPageComponent', () => {
       choose(f, 0, 1);
       expect(languages.language()).toBe('zh-TW');
       expect(localStorage.getItem('capella:ui-language')).toBe('zh-TW');
-      expect(checked(f, 0)).toEqual([false, true]);
+      expect(checked(f, 0)).toEqual([false, true, false]);
+    });
+
+    it('can switch to Japanese', () => {
+      const f = create();
+      choose(f, 0, 2);
+      expect(languages.language()).toBe('ja');
+      expect(checked(f, 0)).toEqual([false, false, true]);
     });
 
     it('shows a language that was already chosen elsewhere', () => {
       languages.setLanguage('zh-TW');
       const f = create();
-      expect(checked(f, 0)).toEqual([false, true]);
+      expect(checked(f, 0)).toEqual([false, true, false]);
     });
   });
 

@@ -25,8 +25,8 @@ describe('LanguageService', () => {
     TestBed.inject(DOCUMENT).documentElement.lang = '';
   });
 
-  it('supports English and Traditional Chinese', () => {
-    expect(SUPPORTED_LANGUAGES).toEqual(['en', 'zh-TW']);
+  it('supports English, Traditional Chinese and Japanese', () => {
+    expect(SUPPORTED_LANGUAGES).toEqual(['en', 'zh-TW', 'ja']);
   });
 
   describe('first visit, following the browser', () => {
@@ -41,7 +41,9 @@ describe('LanguageService', () => {
       ['zh-CN', 'en'],
       ['zh-Hans', 'en'],
       ['zh', 'en'],
-      ['ja', 'en'],
+      ['ja', 'ja'],
+      ['ja-JP', 'ja'],
+      ['JA-jp', 'ja'],
       ['en-US', 'en'],
       ['', 'en'],
       [undefined, 'en'],

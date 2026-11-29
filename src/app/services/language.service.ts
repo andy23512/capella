@@ -3,9 +3,9 @@ import { Injectable, effect, inject, signal } from '@angular/core';
 import { Meta } from '@angular/platform-browser';
 import { TranslateService } from '@ngx-translate/core';
 
-export type UiLanguage = 'en' | 'zh-TW';
+export type UiLanguage = 'en' | 'zh-TW' | 'ja';
 
-export const SUPPORTED_LANGUAGES: readonly UiLanguage[] = ['en', 'zh-TW'];
+export const SUPPORTED_LANGUAGES: readonly UiLanguage[] = ['en', 'zh-TW', 'ja'];
 
 const DEFAULT_LANGUAGE: UiLanguage = 'en';
 const STORAGE_KEY = 'capella:ui-language';
@@ -26,6 +26,9 @@ function resolveBrowserLanguage(cultureLang: string | undefined): UiLanguage {
     return cultureLang;
   }
   const lower = cultureLang.toLowerCase();
+  if (lower === 'ja' || lower.startsWith('ja-')) {
+    return 'ja';
+  }
   if (
     lower.startsWith('zh') &&
     (lower.includes('hant') ||

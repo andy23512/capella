@@ -1,6 +1,7 @@
 import { APP_ROUTES } from '../app.routes';
 import en from '../../assets/i18n/en.json';
 import zhTW from '../../assets/i18n/zh-TW.json';
+import ja from '../../assets/i18n/ja.json';
 import { DEVICES } from './devices';
 import {
   ALL_EXERCISES,
@@ -23,6 +24,7 @@ function leafKeys(node: unknown, prefix = ''): string[] {
 
 const EN = new Set(leafKeys(en));
 const ZH = new Set(leafKeys(zhTW));
+const JA = new Set(leafKeys(ja));
 const CHAPTERS = UNITS.flatMap((u) => u.chapters);
 const unique = (values: string[]) => new Set(values).size === values.length;
 
@@ -194,12 +196,18 @@ describe('exercises', () => {
 });
 
 describe('translation files', () => {
-  it('have the same keys in English and Traditional Chinese', () => {
+  it('have the same keys in English, Traditional Chinese and Japanese', () => {
     expect([...EN].filter((k) => !ZH.has(k)))
       .withContext('only in en')
       .toEqual([]);
     expect([...ZH].filter((k) => !EN.has(k)))
       .withContext('only in zh-TW')
+      .toEqual([]);
+    expect([...EN].filter((k) => !JA.has(k)))
+      .withContext('only in en (missing from ja)')
+      .toEqual([]);
+    expect([...JA].filter((k) => !EN.has(k)))
+      .withContext('only in ja')
       .toEqual([]);
   });
 
@@ -214,5 +222,6 @@ describe('translation files', () => {
           : [];
     expect(empty(en)).withContext('en').toEqual([]);
     expect(empty(zhTW)).withContext('zh-TW').toEqual([]);
+    expect(empty(ja)).withContext('ja').toEqual([]);
   });
 });
