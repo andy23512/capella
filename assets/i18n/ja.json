@@ -1,0 +1,409 @@
+{
+  "settings": {
+    "title": "設定",
+    "language": {
+      "title": "言語",
+      "description": "サイトで使用する言語を選択します。"
+    },
+    "deviceLayout": {
+      "title": "デバイスのレイアウト",
+      "description": "レイアウト図と練習で、どのデバイスの初期レイアウトに合わせるかを選びます。",
+      "cc1Cc2Ccu": "CC1 / CC2 / CCU の初期レイアウト",
+      "m4g": "M4G の初期レイアウト",
+      "m4gNote": "Master Forge には 3 つ目の親指スイッチがないため、これを選ぶとレイアウト図ではそのスイッチが表示されなくなります。"
+    }
+  },
+  "home": {
+    "tagline": "CharaChorder 3D 入力デバイスの非公式チュートリアルサイトです。CharaChorder とは提携・関連・承認・公認など、いかなる公式な関係もありません。",
+    "description": "CharaChorder 3D 入力デバイスは、一般的なキーボードの平面に並んだキーの代わりに、5 方向に動くスイッチを備えています。1 本の指でさまざまな文字を入力でき、複数のスイッチを同時に押す和音で、単語まるごとを一度に出力することもできます。Capella は、短い章を一つずつ進めながら、ハードウェアのしくみと実際の使い方を案内します。",
+    "assumptions": {
+      "title": "このチュートリアルの前提：",
+      "keyboardLayout": "OS のキーボードレイアウトが QWERTY - US に設定されていること。サイト全体のキーの表記と位置は QWERTY - US が基準です。OS が別のレイアウトの場合、一部の表記がデバイス上の表示と異なることがあります。",
+      "deviceDefaults": "お使いの CharaChorder 3D 入力デバイスが、初期レイアウトと初期和音ライブラリのままであること。どちらかを変更している場合、一部の練習や和音が説明どおりに動作しないことがあります。"
+    },
+    "start": "{{unit}} を始める"
+  },
+  "nav": {
+    "learningMap": "学習マップ",
+    "settings": "設定",
+    "openMenu": "サイドメニューを開く",
+    "sourceCode": "ソースコード"
+  },
+  "chapterNav": {
+    "withUnit": "{{unit}}：{{title}}"
+  },
+  "unitIntro": {
+    "title": "はじめに",
+    "inThisUnit": "このユニットの内容"
+  },
+  "unitSummary": {
+    "title": "まとめ",
+    "otherResources": "その他の資料"
+  },
+  "learningMap": {
+    "title": "学習マップ",
+    "description": "開いた章と完了した練習を、ひと目で確認できます。",
+    "chaptersRead": "/ {{total}} 章を閲覧済み",
+    "exercisesCompleted": "/ {{total}} 件の練習を完了",
+    "exercisesDisabledOnM4g": "M4G レイアウトでは練習を利用できません",
+    "exerciseProgress": "{{completed}} / {{total}} 件の練習を完了"
+  },
+  "units": {
+    "unit-1": {
+      "title": "ユニット 1：はじめに",
+      "shortTitle": "ユニット 1",
+      "introduction": "このユニットでは、デバイスに触れる前の土台として、CharaChorder 3D 入力デバイスとは何か、そしてラインナップ全体の基本となる 5 方向スイッチのしくみを学びます。現行の 4 機種を紹介したあと、インタラクティブなスイッチ図で、傾ける方向とスイッチの向きによって 1 つのスイッチにできることがどう変わるかを体験します。",
+      "summary": "CharaChorder 3D 入力デバイスの 4 機種（CC1、CC2、CCU、Master Forge）と、共通する 5 方向スイッチの仕組みによって、1 つの物理スイッチが最大 5 つの入力になることを学びました。また、スイッチの向きはデバイスによって異なることも確認しました。CC1/CC2/CCU は指の自然な動きに沿っており、Master Forge はデジタイザーの端に沿っています。この土台ができたので、ユニット 2 では標準キーの練習に進みます。",
+      "resources": {
+        "resource1": {
+          "label": "CharaChorder 公式ドキュメント（英語）",
+          "url": "https://docs.charachorder.com/"
+        },
+        "resource2": {
+          "label": "Tangent による Master Forge のレビュー",
+          "url": "https://andy23512.github.io/blog-ja/tangent-%E3%81%AB%E3%82%88%E3%82%8B-master-forge-%E3%81%AE%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC/"
+        },
+        "resource3": {
+          "label": "CharaChorder の手の置き方（英語、LambChorder の動画）",
+          "url": "https://www.youtube.com/watch?v=GXvsBoK55B8"
+        }
+      }
+    },
+    "unit-2": {
+      "title": "ユニット 2：標準キー",
+      "shortTitle": "ユニット 2",
+      "introduction": "スイッチの仕組みを理解したら、実際に使ってみましょう。このユニットでは、普通のキーボードでおなじみの標準キー、つまり文字、数字、記号、Enter や Backspace などの機能キー、F1～F12 のファンクションキーを、CharaChorder の 5 方向スイッチで練習します。最後に、デバイスに内蔵されたマウス機能を扱います。どれもデバイスから手を離さずに操作できます。各章には短い練習がいくつかあり、押すべきスイッチをライブのレイアウト図が光って教えてくれます。",
+      "summary": "CharaChorder 3D 入力デバイスのスイッチで、標準キーのひととおり（文字、数字、記号、機能キー、F1～F12、内蔵のマウス機能）を練習しました。どの章でも同じレイアウト図とハイライトのしくみを使っています。ここまでの内容は、デバイスのほかの機能の土台になります。その中には、CharaChorder を普通のキーボードと大きく分ける和音入力も含まれます。",
+      "resources": {
+        "resource1": {
+          "label": "Tangent による、CharaChorder 3D 入力デバイスでの英語の文字入力の学習に関するおすすめ",
+          "url": "https://andy23512.github.io/blog-ja/tangent-%E3%81%AB%E3%82%88%E3%82%8B-charachorder-3d-%E5%85%A5%E5%8A%9B%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A7%E3%81%AE%E8%8B%B1%E8%AA%9E%E3%81%AE%E6%96%87%E5%AD%97%E5%85%A5%E5%8A%9B%E3%81%AE%E5%AD%A6%E7%BF%92%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E3%81%99%E3%81%99%E3%82%81/"
+        }
+      }
+    },
+    "unit-3": {
+      "title": "ユニット 3：CharaChorder の特殊キー",
+      "shortTitle": "ユニット 3",
+      "introduction": "標準キーのほかに、CharaChorder 3D 入力デバイスには独自の機能がいくつかあります。このユニットでは、そのうち 2 つを扱います。直前の入力を繰り返す DUP（同じ文字を重ねるときに便利です）と、反対の手の文字を、使っている側の手に映す片手入力モードの Ambidextrous Throwover です。",
+      "summary": "DUP と Ambidextrous Throwover を学びました。どちらも普通のキーボードにはない機能です。DUP は直前の入力を繰り返すことで、同じキーをもう一度押す手間を省きます。Ambidextrous Throwover は、もう一方の手がふさがっているときでも、片手だけで全ての文字に届くようにします。ユニット 2 の標準キーと合わせて、次に学ぶ和音入力に必要な基本の部品がそろいました。",
+      "resources": {
+        "resource1": {
+          "label": "CharaChorder 公式ドキュメント：用語集（英語）",
+          "url": "https://docs.charachorder.com/Glossary.html"
+        }
+      }
+    },
+    "unit-4": {
+      "title": "ユニット 4：和音入力の基本",
+      "shortTitle": "ユニット 4",
+      "introduction": "ここまでのユニットは、スイッチを 1 つずつ押す文字入力でした。このユニットでは、CharaChorder のもう一つのモードである和音入力を紹介します。複数のスイッチを同時に押すと、それらの文字を順に入力するのではなく、単語まるごとなど別のものが出力されます。基本のしくみと、その場で和音を作れる Impulse Chord という機能を見ていきます。",
+      "summary": "和音入力の基本、つまり複数のスイッチを同時に押して 1 つの出力を得るしくみと、その場で新しい和音を作る Impulse Chord を学びました。ユニット 2 と 3 の標準キーや特殊キーと合わせて、CharaChorder のスイッチで文字やコマンドを入力するための、このチュートリアルが扱う基本の道具がそろいました。",
+      "resources": {
+        "resource1": {
+          "label": "CharaChorder 公式ドキュメント：和音（英語）",
+          "url": "https://docs.charachorder.com/Chords.html"
+        },
+        "resource2": {
+          "label": "Tangent による、CharaChorder デバイスでの英語和音入力学習に関するおすすめ",
+          "url": "https://andy23512.github.io/blog-ja/tangent-%E3%81%AB%E3%82%88%E3%82%8B-charachorder-%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A7%E3%81%AE%E8%8B%B1%E8%AA%9E%E5%92%8C%E9%9F%B3%E5%85%A5%E5%8A%9B%E5%AD%A6%E7%BF%92%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E3%81%99%E3%81%99%E3%82%81/"
+        }
+      }
+    },
+    "unit-5": {
+      "title": "ユニット 5：次のステップ",
+      "shortTitle": "ユニット 5"
+    }
+  },
+  "chapters": {
+    "unit-1-introduction": "はじめに",
+    "device-introduction": "第 1 章：デバイス紹介",
+    "3d-switch-introduction": "第 2 章：3D スイッチ紹介",
+    "unit-1-summary": "まとめ",
+    "unit-2-introduction": "はじめに",
+    "letters": "第 1 章：文字",
+    "number": "第 2 章：数字",
+    "symbols": "第 3 章：記号",
+    "functional-keys": "第 4 章：機能キー",
+    "function-keys": "第 5 章：ファンクションキー",
+    "mouse-features": "第 6 章：マウス機能",
+    "unit-2-summary": "まとめ",
+    "unit-3-introduction": "はじめに",
+    "dup": "第 1 章：DUP",
+    "ambidextrous-throwover": "第 2 章：Ambidextrous Throwover",
+    "unit-3-summary": "まとめ",
+    "unit-4-introduction": "はじめに",
+    "simple-chord": "第 1 章：シンプルな和音",
+    "impulse-chord": "第 2 章：Impulse Chord",
+    "unit-4-summary": "まとめ",
+    "whats-next": "次のステップ"
+  },
+  "deviceIntro": {
+    "description": "CharaChorder は「3D 入力デバイス」のシリーズを作っています。これらのデバイスのスイッチは、下に押せるだけでなく、北・東・南・西の 4 方向にも傾けられます。そのため 1 つのスイッチで、動かす方向に応じて最大 5 種類の入力ができます。和音の入力も、キーを順に押すのではなく、複数の指を同時に動かす操作になります。現在、この考え方を共有する機種は 4 つあり、それぞれ形状やスイッチ数が異なります。"
+  },
+  "deviceCard": {
+    "switchesPerHand": "片手 {{count}} 個のスイッチ",
+    "thumbSwitchesPerHand": "片手 {{count}} 個の親指スイッチ",
+    "officialProductPage": "公式製品ページ"
+  },
+  "devices": {
+    "cc1": {
+      "tagline": "元祖モデル：完成品で出荷",
+      "description": "すべての始まりとなったデバイスです。左右 2 つの本体を、取り外せる削り出しアルミ製のセンターバーでつなぎ、3.5mm TRS ケーブルで互いに通信します。電源とデータは USB-C から USB-A のケーブル 1 本で供給されます。接続するだけで使え、デバイス本体に 3 つの設定可能なレイヤーを保存できます。",
+      "notes": "小指のスイッチは、ほかのスイッチより平たく幅広で、届きやすくなっています。"
+    },
+    "cc2": {
+      "tagline": "より軽く、より静かに、より丈夫に",
+      "description": "CC1 と同じ、左右分離でケーブル接続の形状を受け継いだ、改良された第 2 世代です。スイッチの作動はほぼ半分の軽さになり、音は 4 倍以上静かになり、寿命は 5 倍に延びました。しかもキーキャップを交換できます。"
+    },
+    "ccu": {
+      "tagline": "自分で組み立てる、CC2 の電子部品を採用したモデル",
+      "description": "CC2 と同じ基板を使った、3D プリントで作るキットです。設定済みのシェルを選ぶことも、オンラインの CAD ツールで自分好みに作ることもできます。ケースを自分で印刷して組み立てる、CC2 レベルのスイッチ技術を最もカスタマイズしやすく、手頃な価格で手に入れる方法です。"
+    },
+    "master-forge": {
+      "tagline": "ハイブリッドな和音入力のための、デジタイザーベースの設計",
+      "description": "Master Forge は、機械的かつ電気的なブリッジコネクタ（ケーブルに切り替え可能）でつないだ、独立した 2 つの「デジタイザー」でできています。各デジタイザーのスイッチは 9 個ではなく 8 個で、親指専用は片手 2 個です（CC1/CC2/CCU は 3 個）。次の章で見るように、スイッチの向きも従来のデバイスとは異なります。",
+      "notes": "真下に押し込む操作は、CC1/CC2/CCU のように独立した状態としては検出されず、4 つの基本方向が同時に入力されたものとして読み取られます。"
+    }
+  },
+  "switchIntro": {
+    "intro": "CharaChorder 3D 入力デバイスのスイッチはすべて 3D スイッチです。北・東・南・西のどの方向に傾いているかを検出します。CC1、CC2、CCU では、真下に押し込む操作も 5 つ目の独立した状態として検出するため、最大 5 種類の入力を担える本物の<strong>5 方向スイッチ</strong>になります。Master Forge のスイッチは 4 方向です。中央の押し込みがどう違うかは、以下をご覧ください。",
+    "namesTitle": "スイッチの名前",
+    "namesBody": "片手に 9 個のスイッチがあります（Master Forge は 8 個）。このチュートリアルでは、CharaChorder 公式ドキュメントと同じ名前を使います。外側から内側へ数えると、次のとおりです。",
+    "names": {
+      "pinky": "小指（pinky）",
+      "ring": "薬指（ring）",
+      "middle": "中指（middle）",
+      "index": "人差し指（index）",
+      "thumb1": "親指 1（thumb 1）",
+      "thumb2": "親指 2（thumb 2）",
+      "thumb3": "親指 3（thumb 3）"
+    },
+    "namesBlack": "指を置く列の下にある 2 つのスイッチは、デバイスによって名前が異なります。公式ドキュメントでは、CC1 と CC2 では arrow スイッチと mouse スイッチ、Master Forge では aux 1 と aux 2 と呼ばれています。",
+    "thumbTitle": "親指スイッチ",
+    "thumbBody": "各手の最も内側にある 3 つのスイッチが親指スイッチです。レイアウト図では、上から順に親指 1、親指 2、親指 3 と並んでいます。デバイス上では、親指に沿って、付け根に近い側から先端側へ向かうように並んでいます。Master Forge には親指 1 と親指 2 しかありません。",
+    "thumbDirection": "これらのスイッチの北を見つけるには、親指を親指スイッチの並びに沿って置いてみてください。親指が自然に向く方向が北です。下の写真では、矢印が北、つまり上を向いていて、親指 1、2、3 が上から下へ並んでいます。このルールはどのデバイスでも同じです。",
+    "thumbAlt": "デバイスの片側の写真。3 つの親指スイッチの向きを赤い十字で示しています。各十字の片側には矢印があり、北、つまり上を向いています。親指 1、2、3 は上から下へ並んでいます",
+    "thumbPhotoCaption": "赤い十字は各親指スイッチの方向を示し、矢印は北を向いています。",
+    "orientationTitle": "スイッチの向きはデバイスごとに異なります",
+    "orientationBody": "上で説明した 5 つの方向はどのデバイスでも同じですが、物理的にどちらが「北」かは同じではありません。CC1、CC2、CCU では、親指以外のスイッチは指の自然な動きに合わせた向きになっているので、スイッチを傾ける感覚は、その方向へ指を動かす感覚と一致します。Master Forge ではこれが変わります。親指以外のスイッチは、デジタイザー本体の端に合わせた向きになっていて、指が自然に動きたがる方向から約 45° ねじれています。",
+    "ccOrientation": "下の写真の赤い線は、各スイッチがどの向きかを示しています。CC1/CC2/CCU では、この向きが指の自然な動きとそのまま一致します。スイッチを北に傾けることは、指を北に動かすことに対応します。",
+    "forgeOrientation": "下の写真の赤い線は、各スイッチがどの向きかを示しています。Master Forge では、スイッチがデジタイザーの端に沿っているため、指が自然に動きたがる方向から約 45° 回転しています。レイアウトで北や東と表記された方向に入力するには、指を北東や南東へ斜めに動かすことになります。CC1/CC2/CCU で身についた感覚のままだと、誤って隣のスイッチを押してしまうことがあります。",
+    "ccAlt": "CC1/CC2/CCU のデジタイザーの片側の写真。親指以外の各スイッチの向きを赤い十字で示していて、指の自然な方向と一直線に並んでいます",
+    "forgeAlt": "Master Forge のデジタイザーの片側の写真。親指以外の各スイッチの向きを赤い十字で示していて、指の自然な方向に対して約 45° の角度になっています",
+    "reviewUrl": "https://andy23512.github.io/blog-ja/tangent-%E3%81%AB%E3%82%88%E3%82%8B-master-forge-%E3%81%AE%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC/#%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E3%81%AE%E5%90%91%E3%81%8D",
+    "photoCaption": "写真は Tangent の<a href=\"{{url}}\" target=\"_blank\" rel=\"noopener\">Master Forge のレビュー</a>からです。赤い線は各スイッチの向きを示しています。",
+    "naturalVaries": "「自然」な方向がどこを指すかは、人や手によって多少違います。上の写真は絶対的な答えではなく、出発点として考えてください。実際に各スイッチを傾けてみて、自分の指にとって自然な方向を確かめましょう。",
+    "quote": "親指以外のスイッチの向きは、上の写真の赤線で示したようにデジタイザーの向きに沿っています。実際の影響（とレイアウトビューアを使った回避策）については、Tangent の<a href=\"{{url}}\" target=\"_blank\" rel=\"noopener\">Master Forge のレビュー</a>で詳しく説明されています。",
+    "centerPress": "Master Forge には、もう一つ知っておきたい違いがあります。各スイッチは、内部の 4 つの単方向マイクロスイッチでできていて、独立した中央のセンサーがありません。そのため、真下に押し込む操作は、CC1/CC2/CCU のように独立した状態としては検出されず、4 つの基本方向が同時に入力されたものとして読み取られます。"
+  },
+  "chapterIntro": {
+    "letters": "文字は CharaChorder の出発点です。基本の小文字のアルファベットはプライマリレイヤーにあり、レイヤーを切り替えずに、スイッチを 1 回傾けるだけで入力できます。下から練習を選んでください。練習ページが文字を順に出題し、デバイス図の押す場所を光らせて教えます。",
+    "number": "数字は文字とは別のレイヤーにあるので、数字キーを入力する間、数字用のレイヤーシフトキーを押し続ける必要があります。",
+    "symbols": "記号は 2 つの練習に分かれています。標準キーボードの数字キーの列にあるシフト記号と、それ以外の標準的な記号です。多くは Shift、レイヤーシフト、またはその両方を、記号そのもののキーと一緒に押し続ける必要があります。正確な組み合わせは、練習ページで一つずつ示されます。",
+    "functional-keys": "文字、数字、記号のほかに、テキストを編集したり移動したりするためのキーがあります。Space、Enter、Backspace、Tab、Delete、Escape、矢印キーなどの移動キー、そして OS レベルのショートカットに使う Alt/Control/Meta の修飾キーです。",
+    "function-keys": "F1 から F12 までのキーです。数字と同じく、文字や数字とは別のレイヤーにあります。レイヤーシフトキーを押しながらキーを入力し、押すべきキーは練習ページで正確に示されます。F11 は練習から除外しています。多くのシステムが F11 をシステムレベルのショートカット（例：macOS のデスクトップを表示）に割り当てていて、ブラウザでは検出できないためです。",
+    "mouse-features": "キーのほかに、CharaChorder はマウスカーソルを直接操作することもできます。画面上でカーソルを動かす、クリックする、スクロールするといった操作です。下から練習を選んでください。練習ページが操作を順に出題し、デバイス図の押す場所を光らせて教えます。操作の方法は自由です。実機でこれらの操作に割り当てた和音を入力しても、普通のマウスとスクロールホイールを使っても、どちらでも構いません。"
+  },
+  "exercises": {
+    "az": {
+      "title": "A～Z",
+      "description": "アルファベットを順番に 1 文字ずつ入力します。"
+    },
+    "quick-brown-fox": {
+      "title": "Quick Brown Fox",
+      "description": "定番のパングラムです。すべての文字が少なくとも 1 回ずつ登場し、大文字とスペースも含まれます。"
+    },
+    "0-9": {
+      "title": "1～0",
+      "description": "数字を順番に 1 つずつ入力します。"
+    },
+    "shifted-row": {
+      "title": "数字キー列の記号",
+      "description": "数字キーの列にあるシフト記号：! @ # $ % ^ & * ( )"
+    },
+    "punctuation": {
+      "title": "句読点とその他の記号",
+      "description": "引用符や括弧を含む、その他の標準的な記号です。"
+    },
+    "editing": {
+      "title": "編集キー",
+      "description": "Space、Enter、Backspace、Tab、Delete、Escape。"
+    },
+    "navigation": {
+      "title": "移動キー",
+      "description": "矢印キー。"
+    },
+    "modifier-keys": {
+      "title": "修飾キー",
+      "description": "Alt、Control、Meta（Mac では Cmd、Windows では Win）です。ほかのキーと一緒に押して OS レベルのショートカットを実行します。この練習では各スイッチの位置を確認するだけで、実際のショートカットは実行されません。"
+    },
+    "f1-f12": {
+      "title": "F1～F12",
+      "description": "ファンクションキーの列を順番に入力します。F11 はシステムレベルのショートカット（例：macOS のデスクトップを表示）に割り当てられていて、ブラウザでは取得できないため除外しています。"
+    },
+    "mouse-movement": {
+      "title": "カーソルの移動",
+      "description": "マウスカーソルを上、下、左、右に動かします。"
+    },
+    "mouse-clicks": {
+      "title": "左クリックと右クリック",
+      "description": "左クリックのあとに右クリックします。"
+    },
+    "mouse-scroll": {
+      "title": "スクロール",
+      "description": "上、下、左、右にスクロールします。"
+    },
+    "because-chord": {
+      "title": "\"because\" のスターター和音",
+      "description": "B と C を同時に押して離し（デバイスの Press/Release Tolerance の範囲内で）、内蔵の \"because\" 和音を発動させます。3 回繰り返します。"
+    },
+    "double-letters": {
+      "title": "重ね文字",
+      "description": "文字を入力してから DUP を押して繰り返します。「letter」の「tt」のような、どんな重ね文字でも同じ方法が使えます。"
+    }
+  },
+  "exerciseCard": {
+    "disabledOnM4g": "利用できません：Master Forge の初期レイアウトには、一部のマウス機能がありません",
+    "completed": "完了",
+    "steps": "{{count}} ステップ"
+  },
+  "mouseFeatures": {
+    "m4gNotice": {
+      "label": "Master Forge (M4G)：",
+      "before": "初期レイアウトには一部のマウス機能がありません（カーソル移動と右クリックがありません）。そのため、",
+      "settings": "設定",
+      "after": "で M4G レイアウトを選んでいる間は、以下の練習はすべて利用できません。"
+    }
+  },
+  "dupPage": {
+    "intro1": "DUP（\"duplicate\" の略）は、直前の入力を繰り返します。通常の文字入力では、文字の直後に DUP を押すと同じ文字がもう一度入力されます。同じスイッチを 2 回押さなくても、「letter」の「tt」のような重ね文字をすばやく入力できます。和音入力では、同じ文字を重ねる単語を出力するために、和音に DUP を組み込むことができます。",
+    "intro2": "下から練習を選んでください。練習ページが文字を出題したあと DUP を出題し、デバイス図の押す場所を光らせて教えます。"
+  },
+  "atPage": {
+    "intro1": "Ambidextrous Throwover は、Mirror Mode とも呼ばれ、片手での入力のために作られた入力モードです。押している間、本来は反対の手で入力する文字が、操作している側の手に映されます。そのため、片手だけですべての文字に届きます。",
+    "intro2": "このキーは左右の手それぞれにあるので、どちらの手が空いていても使えます。DUP と違い、有効にしても検出できるキー入力は発生しないため、ここに練習はありません。2 つのキーの位置を知っておくだけです。",
+    "try": "下で試してみましょう。初期レイアウトと、各 AT スイッチを押している状態を切り替えて、アルファベットが押している側の手にどう移るかを見てください。指も北と南のキーも同じですが、東と西は入れ替わります。反対の手の文字を、左右そのまま鏡に映したものだからです。",
+    "mirrorNote": "この反転は文字だけではありません。反対の手にあるキーはすべて、句読点、数字、その他の操作も含めて、同じように反転されます。下の図は、わかりやすくするために文字だけを表示しています。",
+    "modeDefault": "初期状態",
+    "modeLeft": "左の AT を押す",
+    "modeRight": "右の AT を押す",
+    "captionDefault": "初期レイアウト：Ambidextrous Throwover キーは押していません。",
+    "captionLeft": "左の AT を押している状態：右手の文字が左手に映ります。",
+    "captionRight": "右の AT を押している状態：左手の文字が右手に映ります。"
+  },
+  "simpleChordPage": {
+    "intro1": "ユニット 1～3 はすべて<strong>文字入力</strong>でした。普通のキーボードと同じように、キーを 1 つずつ順番に押す方法です。CharaChorder のもう一つのモードが<strong>和音入力</strong>で、複数のキーを同時に押して離すことで、それらの文字を 1 つずつ出力するのではなく、単語まるごとなど別のものを出力します。シンプルな和音は、その最も基本的な形で、決まったキーの組み合わせが 1 つの出力に対応します。",
+    "intro2": "CharaChorder の入力デバイスには、英語で最もよく使われる単語のいくつかをカバーする「スターター和音」があらかじめ入っています。Device Manager で自分の和音を追加したり、共有されている和音ライブラリをインポートしたり、Impulse Chord でその場で作ったりすることもできます。下の図は、内蔵のスターター和音の一つです。B と C を同時に押すと、単語 \"because\" が出力されます。",
+    "diagramCaption": "B + C = \"because\"：CharaChorder 内蔵のスターター和音の一つ",
+    "fluidNote": "文字入力と和音入力は同じスイッチを使うので、どちらかを選ぶ必要はありません。CharaChorder 3D 入力デバイスは初期状態で「fluid」入力になっています。キーを 1 つずつ押せば通常どおり入力され、複数のキーを同時に押して、デバイスの Press Tolerance と Release Tolerance の範囲内で同時に離せば、代わりに和音が出力されます。",
+    "tryIt": "試してみましょう",
+    "tryItIntro": "下の練習を選んでください。練習ページが B + C を 3 回出題し、デバイス図の押す場所を光らせて教えます。\"because\" の和音が発動する感覚を、自分で確かめられます。"
+  },
+  "impulsePage": {
+    "intro1": "通常、和音を追加するには、デバイスのソフトウェア（Device Manager）を開いて、あらかじめキーと出力を割り当てる必要があります。<strong>Impulse Chord</strong> はそれを省きます。入力している、まさにその場で和音を作れるので、別のアプリは必要ありません。",
+    "intro2": "呼び出しは <strong>i+DUP</strong> で行います。これはファームウェアに組み込まれた固定の和音で、常に Impulse Chord を起動し、変更はできません。Device Manager で、別のキーや自分の和音に Impulse Chord を割り当てて、別の起動方法にすることもできます。どちらの場合も、Impulse Chord を起動すると、テキスト上で短いプロンプトによる案内が始まります。割り当てたい和音を入力し、impulse を呼び出し、出力したい内容を入力して出力を確定し、最後に、取り込まれた入力を確定します。途中で Escape を押すと、入力した内容を削除しなくても最初からやり直せます。",
+    "intro3": "用途：同じフレーズをまた入力しそうだと気づいた瞬間に、その場限りの和音を取り込めます。先に Device Manager で追加するために、作業の流れを止める必要がありません。",
+    "flowTitle": "操作の流れ",
+    "step1Title": "和音を入力する（省略可）",
+    "step1Body": "入力できる場所ならどこでも、割り当てたい組み合わせを入力します。文字が乱れて表示されたら、その組み合わせは未使用です。既存の出力が表示された場合、続けるとその和音が上書きされます。この手順は省略して、ステップ 4 で組み合わせを入力することもできます。",
+    "step2Title": "Impulse Chord を呼び出す：<strong>i+DUP</strong>",
+    "step2Body": "プロンプト <code>&gt;I&lt;mpulse output:</code> が表示されます。その前に和音入力した内容がプロンプトの前に残っていても問題ありません。",
+    "step3Title": "出力を入力して、<strong>Enter</strong> を押す",
+    "step3Body": "入力した内容はすべて出力として記録されます。間違えたときは、Backspace ではなく Escape で Impulse Chord の画面を抜けてください。",
+    "step4Title": "入力を確認して、<strong>Enter</strong> を押す",
+    "step4Body": "プロンプト <code>&gt;I&lt;mpulse input:</code> に、取り込まれた組み合わせが表示されます。意図したものと違う場合や空の場合は、割り当てたい組み合わせをもう一度入力すれば更新されます。Enter で和音がデバイスに保存されます。",
+    "escapeNote": "どのステップでも <strong>Escape</strong> で最初からやり直せるので、入力した内容を削除する必要はありません。",
+    "tryItIntro": "この練習は実機で行います。代わりに使えるシミュレーションはありません。CharaChorder で Impulse Chord を起動し、練習ボックスに表示されるライブのプロンプトに従って、そのあともデバイスに残る本物の和音を作成しましょう。",
+    "practiceTitle": "Impulse Chord の練習",
+    "practiceDescription": "ステップごとの案内に従って、デバイス上に本物の和音を作成します。",
+    "completed": "完了",
+    "interactive": "インタラクティブ：デバイスが必要です"
+  },
+  "impulsePractice": {
+    "back": "章に戻る",
+    "title": "Impulse Chord の練習",
+    "description": "この練習は、お使いの本物の CharaChorder 3D 入力デバイスに反応します。シミュレーションはありません。下のボックスをクリックしてフォーカスを当て、デバイスで Impulse Chord を起動して、そのまま操作を進めてください。このページは、デバイスが出力した内容をそのまま表示するだけです。",
+    "done": "完了",
+    "skipped": "デバイスの和音ライブラリには触れずに、完了にしました。",
+    "closed": "Impulse Chord のプロンプトが閉じました。Enter で確定していれば、和音は保存されているはずです。実際に入力して確かめてみてください。",
+    "redo": "やり直す",
+    "placeholder": "ここをクリックして、デバイスで Impulse Chord を起動してください",
+    "idle": "ボックスにはまだ何も出力されていません。上のボックスにフォーカスがある状態で、デバイスから Impulse Chord（例：<strong>i+DUP</strong>）を起動してください。先に好きな和音を入力しても構いません。これは省略可能で、プロンプトの前に何が出力されても問題ありません。",
+    "outputStep": "ステップ 1/2：この和音に出力させたいテキストを入力し、デバイスで <strong class=\"text-capella-400\">Enter</strong> を押して確定します。",
+    "nothingTyped": "（まだ何も入力されていません）",
+    "inputStep": "ステップ 2/2：この和音の入力にしたいキーを、すべて同時に押して離します。意図と違ったら、もう一度やり直してください。下の組み合わせは、そのたびに更新されます。",
+    "nothingPressed": "（まだ何も押されていません）",
+    "chaining": "複合和音につなげる 2 つ目の組み合わせを待っています。入力してから Enter を押して確定してください。",
+    "confirm": "これでよければ、Enter を押して確定し、デバイスに保存します。",
+    "mistakeBefore": "間違えましたか？デバイスで <strong>Escape</strong> を押して最初からやり直すか、",
+    "resetBox": "このボックスをリセット",
+    "skip": "デバイスの和音ライブラリを変更したくない場合は、ここをクリックして、スキップして完了にします",
+    "sentenceEnd": "してください。"
+  },
+  "exercisePage": {
+    "back": "章に戻る",
+    "press": "押す",
+    "notInDiagram": "下の初期レイアウト図にはありません。続けるには、キーボードで押してください。",
+    "mistakes": "ミス：{{count}}",
+    "allCorrect": "{{count}}/{{count}} 正解",
+    "mistakeCountOne": "{{count}} 回のミス",
+    "mistakeCountOther": "{{count}} 回のミス",
+    "redo": "やり直す"
+  },
+  "stepLabels": {
+    "ArrowUp": "上矢印",
+    "ArrowDown": "下矢印",
+    "ArrowLeft": "左矢印",
+    "ArrowRight": "右矢印",
+    "AltLeft": "左 Alt",
+    "AltRight": "右 Alt",
+    "ControlLeft": "左 Control",
+    "ControlRight": "右 Control",
+    "MetaLeft": "左 Meta",
+    "MetaRight": "右 Meta",
+    "MouseMoveUp": "上に移動",
+    "MouseMoveDown": "下に移動",
+    "MouseMoveLeft": "左に移動",
+    "MouseMoveRight": "右に移動",
+    "MouseLeftClick": "左クリック",
+    "MouseRightClick": "右クリック",
+    "MouseScrollCoastUp": "上にスクロール",
+    "MouseScrollCoastDown": "下にスクロール",
+    "MouseScrollCoastLeft": "左にスクロール",
+    "MouseScrollCoastRight": "右にスクロール"
+  },
+  "meta": {
+    "description": "Capella は、CharaChorder 3D 入力デバイス（CharaChorder One、CharaChorder Two、CCU、Master Forge）の非公式チュートリアルサイトです。",
+    "ogDescription": "CharaChorder 3D 入力デバイス（CharaChorder One、CharaChorder Two、CCU、Master Forge）の非公式チュートリアルサイトです。"
+  },
+  "unit2Intro": {
+    "m4gBefore": "このユニットのレイアウト図は、Master Forge (M4G) の初期レイアウトを表示しています。CC1 / CC2 / CCU をお使いの場合は、",
+    "settings": "設定",
+    "m4gAfter": "を開いて、CC1 / CC2 / CCU のレイアウトに戻してください。",
+    "ccBefore": "このユニットのレイアウト図は、CC1 / CC2 / CCU の初期レイアウトを前提にしています。Master Forge (M4G) をお使いの場合は、始める前に",
+    "ccAfter": "を開いて、M4G レイアウトに切り替えてください。"
+  },
+  "switch": {
+    "naturalUp": "指の自然な「上」",
+    "press": "押す"
+  },
+  "whatsNext": {
+    "title": "次のステップ",
+    "lead": "Capella のチュートリアルは以上です。デバイス、標準キー、特殊キー、そして和音入力の基本がわかりました。ただし、CharaChorder を習得するための最初の段階にすぎません。ここからの進め方を紹介します。",
+    "recapTitle": "学んだこと",
+    "recap": {
+      "unit1": "CharaChorder 3D 入力デバイスの 4 機種と、1 つの 3D スイッチから最大 5 つの入力が得られるしくみを知りました。",
+      "unit2": "標準キー（文字、数字、記号、機能キー、F1～F12、マウス機能）を入力しました。",
+      "unit3": "標準のキーボードにはない 2 つのキー、DUP と Ambidextrous Throwover を使いました。",
+      "unit4": "複数のスイッチを同時に押して和音を入力し、Impulse Chord でその場で和音を作りました。"
+    },
+    "nextTitle": "ここから先へ",
+    "nextDescription": "各キーの役割を知っていることと、見ずに押せることは別です。次の段階は、レイアウトが指に染みつくまで練習することです。この記事では、その次の段階に必要な情報を紹介しています。",
+    "article": {
+      "title": "Tangent による、英語の文字入力の学習に関するおすすめ",
+      "description": "このチュートリアルの次のステップは、視覚的な補助が要らなくなるまでデバイスのレイアウトを練習することです。この記事では、英語の 1 文字ずつの入力を例に、その方法を説明しています。",
+      "cta": "「デバイスレイアウトを練習する」を読む",
+      "url": "https://andy23512.github.io/blog-ja/tangent-%E3%81%AB%E3%82%88%E3%82%8B-charachorder-3d-%E5%85%A5%E5%8A%9B%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%81%A7%E3%81%AE%E8%8B%B1%E8%AA%9E%E3%81%AE%E6%96%87%E5%AD%97%E5%85%A5%E5%8A%9B%E3%81%AE%E5%AD%A6%E7%BF%92%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%81%8A%E3%81%99%E3%81%99%E3%82%81/#%E3%83%87%E3%83%90%E3%82%A4%E3%82%B9%E3%83%AC%E3%82%A4%E3%82%A2%E3%82%A6%E3%83%88%E3%82%92%E7%B7%B4%E7%BF%92%E3%81%99%E3%82%8B"
+    }
+  }
+}
