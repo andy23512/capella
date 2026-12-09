@@ -40,6 +40,5 @@ export const DEVICES: Device[] = [
     switchesPerHand: 8,
     thumbSwitchesPerHand: 2,
     notesKey: 'devices.master-forge.notes',
-    productUrl: 'https://www.charachorder.com/products/master-forge-1',
   },
 ];
